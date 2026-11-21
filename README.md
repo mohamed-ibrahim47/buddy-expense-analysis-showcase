@@ -33,7 +33,7 @@ Real screens from the app's demo mode.
 - **Typed something straight into Excel?** The app picks it up next time it opens.
 - **Every save is checked** (zip structure and checksums) before it replaces your file, and a backup is kept.
 
-Nothing is sent anywhere. The app doesn't even ask for internet access.
+Nothing about you is sent anywhere. The app works offline; it goes online only for prices and the assistant's model, and only if you turn that on.
 
 ## What it does
 
@@ -72,7 +72,7 @@ The Buddy isn't a list of fixed reminders. It works in three steps, all on the p
 
 ## Privacy
 
-No account, no login, no internet permission, no analytics, no ads. Your file stays on your phone, with a backup before every change. Full details in the **[privacy policy](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/privacy.html)**.
+No account, no login, no analytics, no ads; online prices and model downloads stay off unless you turn them on. Your file stays on your phone, with a backup before every change. Full details in the **[privacy policy](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/privacy.html)**.
 
 ## How it's built
 

@@ -22,20 +22,35 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Buddy Expense Analysis · Last updated 21 October 2026</p>
+  <p class="muted">Buddy Expense Analysis · Last updated 21 November 2026</p>
 
-  <p><strong>In short: the app has no account, no server and no internet access. Everything you enter stays on your phone, in your own Excel file.</strong></p>
+  <p><strong>In short: the app has no account and no server, and works offline. It goes online only for prices and the assistant's model, and only if you turn that on. Everything you enter stays on your phone, in your own Excel file.</strong></p>
 
   <h2>What the app stores, and where</h2>
   <ul>
     <li>Your expenses, income, wallets, cards, debts and settings are written into the Excel (.xlsx) file <em>you</em> choose or create. The file stays where you keep it: on the phone, or in a cloud folder you picked yourself.</li>
     <li>A few preferences (such as the Buddy's persona, whether the total is hidden, and the backups the app keeps before each change) are stored in the app's private storage on your phone.</li>
-    <li>Nothing is sent to the developer or to anyone else. The app does not request the internet permission, so it cannot send data anywhere.</li>
+    <li>Nothing about you is sent to the developer or to anyone else.</li>
+  </ul>
+
+  <h2>Online prices and the assistant's model (off unless you turn them on)</h2>
+  <p>The app works offline. It goes online only after you turn on <strong>Settings → Online prices and model downloads</strong>, and only for two things:</p>
+  <ul>
+    <li><strong>Prices</strong>: gold (21 and 24 karat) and the US dollar in Egyptian pounds, once a day and when you open the Assistant with old prices. They come from three fixed sites: <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> (open.er-api.com), currency-api (cdn.jsdelivr.net) and Gold API (api.gold-api.com). Every phone sends the same request, which carries nothing about you. Bank certificate rates and share prices are never fetched; you type them yourself.</li>
+    <li><strong>The assistant's model</strong>: when you tap Download, the model file is downloaded from Hugging Face (huggingface.co and its download servers). Nothing is uploaded.</li>
+  </ul>
+  <p>Requests never carry your expenses, your file, your messages, your questions, an account or any identifier of you or your phone. The app talks to no other site. Fetched prices are kept in the app's private storage, not in your file. Turn the switch off at any time: scheduled checks and downloads stop at once.</p>
+
+  <h2>Buddy Assistant</h2>
+  <ul>
+    <li>The assistant's model runs on your phone. Your questions and its answers never leave it.</li>
+    <li>Every number comes from your own file or a dated price. What it remembers (savings, goals, what you tell it) is written to a hidden sheet in your own Excel file, only after you confirm.</li>
+    <li>Its guidance is educational, from your own numbers. It is not licensed financial advice; decisions stay with you.</li>
   </ul>
 
   <h2>What the app does not do</h2>
   <ul>
-    <li>No sign-up, no login, no analytics, no advertising, no tracking, no third-party SDKs that collect data.</li>
+    <li>No sign-up, no login, no analytics, no crash reporting, no advertising, no tracking, no third-party SDKs that collect data.</li>
     <li>No selling or sharing of data, because no data ever reaches us.</li>
   </ul>
 
@@ -45,6 +60,8 @@
     <li><strong>Notifications</strong>: for the optional Buddy notes and payment reminders. They are written on the phone from your own data.</li>
     <li><strong>Run after restart / ignore battery optimisation</strong>: so a scheduled reminder still arrives after the phone restarts or sleeps.</li>
     <li><strong>SMS (only in the version that offers it, and only if you turn it on)</strong>: the app reads your bank and wallet messages on the phone to list transactions you may want to add. Messages are never stored outside your phone and never sent anywhere. You can turn this off at any time in Settings. Other versions read only messages you paste or share into the app yourself.</li>
+    <li><strong>Internet</strong>: used only for the prices and the model download above, and only while you have that switch on.</li>
+    <li><strong>Run a download in the foreground</strong>: so a model download shows a notification with its progress and a cancel button.</li>
     <li><strong>Network state</strong>: added by an Android system library that schedules background work; it only tells whether the phone is online and cannot send data.</li>
   </ul>
 
@@ -67,20 +84,35 @@
 
   <section dir="rtl" lang="ar">
     <h1>سياسة الخصوصية</h1>
-    <p class="muted">Buddy Expense Analysis · آخر تحديث ٢١ أكتوبر ٢٠٢٦</p>
+    <p class="muted">Buddy Expense Analysis · آخر تحديث ٢١ نوفمبر ٢٠٢٦</p>
 
-    <p><strong>باختصار: التطبيق مالوش حساب ولا سيرفر ولا بيستخدم الإنترنت. كل اللي بتدخله بيفضل على موبايلك، في ملف Excel بتاعك.</strong></p>
+    <p><strong>باختصار: التطبيق مالوش حساب ولا سيرفر، وبيشتغل من غير نت. مش بيدخل النت غير علشان الأسعار وموديل المساعد، ولو إنت شغّلت ده بس. كل اللي بتدخله بيفضل على موبايلك، في ملف Excel بتاعك.</strong></p>
 
     <h2>التطبيق بيحفظ إيه وفين</h2>
     <ul>
       <li>مصاريفك ودخلك ومحافظك وكروتك وديونك وإعداداتك بتتكتب في ملف Excel ‏(.xlsx) <em>إنت</em> اللي بتختاره أو بتعمله. الملف بيفضل مكان ما إنت حاطه: على الموبايل أو في فولدر سحابي إنت اخترته.</li>
       <li>شوية تفضيلات (زي شخصية بادي، وإخفاء الإجمالي، والنسخ الاحتياطية اللي التطبيق بيعملها قبل أي تغيير) بتتحفظ في مساحة التطبيق الخاصة على موبايلك.</li>
-      <li>مفيش أي حاجة بتتبعت للمطوّر ولا لأي حد. التطبيق مش طالب صلاحية الإنترنت، فمش ممكن يبعت بيانات لأي مكان.</li>
+      <li>مفيش أي حاجة عنك بتتبعت للمطوّر ولا لأي حد.</li>
+    </ul>
+
+    <h2>أسعار النت وموديل المساعد (مقفولين إلا لو إنت شغّلتهم)</h2>
+    <p>التطبيق بيشتغل من غير نت. مش بيدخل النت غير لما تشغّل <strong>الإعدادات ← أسعار من النت وتحميل الموديل</strong>، ولحاجتين بس:</p>
+    <ul>
+      <li><strong>الأسعار</strong>: الدهب (عيار 21 و24) والدولار بالجنيه، مرة في اليوم ولما تفتح المساعد والأسعار قديمة. بتيجي من تلات مواقع ثابتة: <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> ‏(open.er-api.com)، وcurrency-api ‏(cdn.jsdelivr.net)، وGold API ‏(api.gold-api.com). كل الموبايلات بتبعت نفس الطلب، ومفيهوش أي حاجة عنك. عوايد الشهادات وأسعار الأسهم عمرها ما بتتجاب من النت، إنت اللي بتكتبها.</li>
+      <li><strong>موديل المساعد</strong>: لما تدوس تحميل، ملف الموديل بينزل من Hugging Face ‏(huggingface.co وسيرفرات التحميل بتاعته). مفيش حاجة بتترفع.</li>
+    </ul>
+    <p>الطلبات عمرها ما فيها مصاريفك ولا ملفك ولا رسايلك ولا أسئلتك ولا حساب ولا أي حاجة بتعرّف عليك أو على موبايلك. التطبيق مش بيكلّم أي موقع تاني. الأسعار اللي بتتجاب بتتحفظ في مساحة التطبيق الخاصة، مش في ملفك. تقدر تقفل الخاصية في أي وقت، والتحديثات والتحميل بيقفوا على طول.</p>
+
+    <h2>مساعد Buddy</h2>
+    <ul>
+      <li>موديل المساعد بيشتغل على موبايلك. أسئلتك وردوده عمرها ما بتطلع منه.</li>
+      <li>كل رقم جاي من ملفك إنت أو من سعر بتاريخه. اللي بيفتكره (المدخرات والأهداف واللي بتقوله) بيتكتب في شيت مخفي في ملف الإكسل بتاعك، وبعد ما توافق بس.</li>
+      <li>كلامه إرشاد من أرقامك إنت، مش نصيحة مالية مرخّصة. القرار في الآخر ليك.</li>
     </ul>
 
     <h2>التطبيق مش بيعمل إيه</h2>
     <ul>
-      <li>مفيش تسجيل ولا دخول ولا تحليلات ولا إعلانات ولا تتبّع ولا مكتبات خارجية بتجمع بيانات.</li>
+      <li>مفيش تسجيل ولا دخول ولا تحليلات ولا تقارير أعطال ولا إعلانات ولا تتبّع ولا مكتبات خارجية بتجمع بيانات.</li>
       <li>مفيش بيع ولا مشاركة لبيانات، لأن مفيش بيانات بتوصلنا أصلاً.</li>
     </ul>
 
@@ -90,6 +122,8 @@
       <li><strong>الإشعارات</strong>: لملاحظات بادي وتذكير المدفوعات (اختياري). بتتكتب على الموبايل من بياناتك إنت.</li>
       <li><strong>التشغيل بعد إعادة التشغيل / تجاهل توفير البطارية</strong>: علشان التذكير يوصل حتى لو الموبايل اتقفل واتفتح أو نام.</li>
       <li><strong>الرسائل (في النسخة اللي فيها الميزة دي بس، ولو إنت شغّلتها)</strong>: التطبيق بيقرا رسايل البنك والمحافظ على الموبايل علشان يعرضلك العمليات اللي ممكن تضيفها. الرسايل عمرها ما بتتحفظ برّه موبايلك ولا بتتبعت لأي مكان، وتقدر تقفل الميزة في أي وقت من الإعدادات. النسخ التانية بتقرا بس الرسايل اللي إنت بتلزقها أو تشاركها للتطبيق.</li>
+      <li><strong>الإنترنت</strong>: للأسعار وتحميل الموديل اللي فوق بس، وطول ما الخاصية دي شغّالة بس.</li>
+      <li><strong>تشغيل التحميل في المقدمة</strong>: علشان تحميل الموديل يظهر كإشعار فيه التقدم وزرار إلغاء.</li>
       <li><strong>حالة الشبكة</strong>: بتضيفها مكتبة من أندرويد بتنظّم الشغل في الخلفية؛ بتعرف بس إذا كان الموبايل متوصل ولا لأ، ومش بتبعت أي بيانات.</li>
     </ul>
 
