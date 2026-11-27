@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Buddy Expense Analysis · Last updated 21 November 2026</p>
+  <p class="muted">Buddy Expense Analysis · Last updated 27 November 2026</p>
 
   <p><strong>In short: the app has no account and no server, and works offline. It goes online only for prices and the assistant's model, and only if you turn that on. Everything you enter stays on your phone, in your own Excel file.</strong></p>
 
@@ -40,6 +40,13 @@
     <li><strong>The assistant's model</strong>: when you tap Download, the model file is downloaded from Hugging Face (huggingface.co and its download servers). Nothing is uploaded.</li>
   </ul>
   <p>Requests never carry your expenses, your file, your messages, your questions, an account or any identifier of you or your phone. The app talks to no other site. Fetched prices are kept in the app's private storage, not in your file. Turn the switch off at any time: scheduled checks and downloads stop at once.</p>
+
+  <h2>Saying an expense (hold +)</h2>
+  <ul>
+    <li>While you hold the + button, the app listens through the microphone until you let go. It never uses the microphone at any other time.</li>
+    <li>The app never records or keeps audio. Your words are turned into text by your phone's own speech service: on the phone itself when the phone supports that (Android 12 and newer, with the language installed for offline use); otherwise that service (usually Google's) may process them on its servers, and the app says so while it listens.</li>
+    <li>The text is read on your phone to find the amounts and categories. You see every item, and nothing is saved until you tap Save all. The text is not kept afterwards.</li>
+  </ul>
 
   <h2>Buddy Assistant</h2>
   <ul>
@@ -60,6 +67,7 @@
     <li><strong>Notifications</strong>: for the optional Buddy notes and payment reminders. They are written on the phone from your own data.</li>
     <li><strong>Run after restart / ignore battery optimisation</strong>: so a scheduled reminder still arrives after the phone restarts or sleeps.</li>
     <li><strong>SMS (only in the version that offers it, and only if you turn it on)</strong>: the app reads your bank and wallet messages on the phone to list transactions you may want to add. Messages are never stored outside your phone and never sent anywhere. You can turn this off at any time in Settings. Other versions read only messages you paste or share into the app yourself.</li>
+    <li><strong>Microphone</strong>: only while you hold + to say an expense.</li>
     <li><strong>Internet</strong>: used only for the prices and the model download above, and only while you have that switch on.</li>
     <li><strong>Run a download in the foreground</strong>: so a model download shows a notification with its progress and a cancel button.</li>
     <li><strong>Network state</strong>: added by an Android system library that schedules background work; it only tells whether the phone is online and cannot send data.</li>
@@ -84,7 +92,7 @@
 
   <section dir="rtl" lang="ar">
     <h1>سياسة الخصوصية</h1>
-    <p class="muted">Buddy Expense Analysis · آخر تحديث ٢١ نوفمبر ٢٠٢٦</p>
+    <p class="muted">Buddy Expense Analysis · آخر تحديث ٢٧ نوفمبر ٢٠٢٦</p>
 
     <p><strong>باختصار: التطبيق مالوش حساب ولا سيرفر، وبيشتغل من غير نت. مش بيدخل النت غير علشان الأسعار وموديل المساعد، ولو إنت شغّلت ده بس. كل اللي بتدخله بيفضل على موبايلك، في ملف Excel بتاعك.</strong></p>
 
@@ -102,6 +110,13 @@
       <li><strong>موديل المساعد</strong>: لما تدوس تحميل، ملف الموديل بينزل من Hugging Face ‏(huggingface.co وسيرفرات التحميل بتاعته). مفيش حاجة بتترفع.</li>
     </ul>
     <p>الطلبات عمرها ما فيها مصاريفك ولا ملفك ولا رسايلك ولا أسئلتك ولا حساب ولا أي حاجة بتعرّف عليك أو على موبايلك. التطبيق مش بيكلّم أي موقع تاني. الأسعار اللي بتتجاب بتتحفظ في مساحة التطبيق الخاصة، مش في ملفك. تقدر تقفل الخاصية في أي وقت، والتحديثات والتحميل بيقفوا على طول.</p>
+
+    <h2>قول المصروف (دوس مطوّل على +)</h2>
+    <ul>
+      <li>وإنت دايس مطوّل على زرار +، التطبيق بيسمع من الميكروفون لحد ما تشيل صباعك. مش بيستخدم الميكروفون في أي وقت تاني.</li>
+      <li>التطبيق عمره ما بيسجّل ولا بيحفظ صوت. كلامك بيتحوّل لكتابة عن طريق خدمة الصوت اللي في موبايلك: على الموبايل نفسه لو بيدعم ده (أندرويد 12 وأحدث، واللغة متنزّلة للاستخدام من غير نت)، وإلا الخدمة دي (غالبًا بتاعة Google) ممكن تعالجه على سيرفراتها، والتطبيق بيقولك ده وهو بيسمع.</li>
+      <li>الكتابة بتتقري على موبايلك علشان يطلع منها المبالغ والفئات. بتشوف كل حاجة، ومفيش حاجة بتتحفظ غير لما تدوس احفظ الكل. والكتابة مش بتتحفظ بعد كده.</li>
+    </ul>
 
     <h2>مساعد Buddy</h2>
     <ul>
@@ -122,6 +137,7 @@
       <li><strong>الإشعارات</strong>: لملاحظات بادي وتذكير المدفوعات (اختياري). بتتكتب على الموبايل من بياناتك إنت.</li>
       <li><strong>التشغيل بعد إعادة التشغيل / تجاهل توفير البطارية</strong>: علشان التذكير يوصل حتى لو الموبايل اتقفل واتفتح أو نام.</li>
       <li><strong>الرسائل (في النسخة اللي فيها الميزة دي بس، ولو إنت شغّلتها)</strong>: التطبيق بيقرا رسايل البنك والمحافظ على الموبايل علشان يعرضلك العمليات اللي ممكن تضيفها. الرسايل عمرها ما بتتحفظ برّه موبايلك ولا بتتبعت لأي مكان، وتقدر تقفل الميزة في أي وقت من الإعدادات. النسخ التانية بتقرا بس الرسايل اللي إنت بتلزقها أو تشاركها للتطبيق.</li>
+      <li><strong>الميكروفون</strong>: بس وإنت دايس مطوّل على + علشان تقول مصروف.</li>
       <li><strong>الإنترنت</strong>: للأسعار وتحميل الموديل اللي فوق بس، وطول ما الخاصية دي شغّالة بس.</li>
       <li><strong>تشغيل التحميل في المقدمة</strong>: علشان تحميل الموديل يظهر كإشعار فيه التقدم وزرار إلغاء.</li>
       <li><strong>حالة الشبكة</strong>: بتضيفها مكتبة من أندرويد بتنظّم الشغل في الخلفية؛ بتعرف بس إذا كان الموبايل متوصل ولا لأ، ومش بتبعت أي بيانات.</li>
