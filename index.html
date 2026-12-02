@@ -153,9 +153,10 @@ ul.ticks b { color: #fff; }
 @media (max-width: 900px) { .cards { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
 
-.soon { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; }
-.soon .card { position: relative; overflow: hidden; }
-.soon .card::after { content: "Soon"; position: absolute; top: 18px; right: 18px; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 99px; background: rgba(251,191,36,.15); color: var(--am); }
+.newin .card { position: relative; overflow: hidden; }
+.newin .card::after { content: "New"; position: absolute; top: 18px; right: 18px; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 99px; background: rgba(45,212,191,.15); color: var(--te); }
+.newin .card ul { margin: 10px 0 0; padding-left: 18px; color: var(--mu); font-size: 14px; display: grid; gap: 6px; }
+.dl-note { color: var(--mu); font-size: 13.5px; margin: 12px 0 0; }
 @media (max-width: 640px) { .soon { grid-template-columns: 1fr; } }
 
 .arabic { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; margin-top: 40px; padding: 34px; border-radius: 28px; background: var(--hero); position: relative; overflow: hidden; }
@@ -192,6 +193,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   <div class="wrap">
     <a class="logo" href="#top"><img src="images/icon.svg" alt="">Buddy Expense Analysis</a>
     <div class="links">
+      <a href="#new">New in 2.0</a>
       <a href="#features">Features</a>
       <a href="#buddy">The Buddy</a>
       <a href="#screens">Screens</a>
@@ -203,13 +205,14 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
 <main class="wrap" id="top">
   <div class="hero">
     <div class="reveal">
-      <span class="badge"><b></b>Android · English &amp; العربية · Version 1.0</span>
+      <span class="badge"><b></b>Android · English &amp; العربية · Version 2.0</span>
       <h1>Your money, in <em>your own Excel file</em>. With a Buddy who notices.</h1>
       <p class="lead">No account, no server, and it works offline. Every expense is a cell in a normal .xlsx file on your phone that you can open in Excel any time. The app reads it, writes to it, and makes sense of it.</p>
       <div class="cta">
-        <a class="btn main" href="#screens">See it in action →</a>
-        <a class="btn ghost" href="#features">What it does</a>
+        <a class="btn main" href="https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest">Download for Android ↓</a>
+        <a class="btn ghost" href="#new">What's new in 2.0 →</a>
       </div>
+      <p class="dl-note">A free APK from GitHub (about 55 MB), for Android 8 and newer. No bank-SMS permission: share or paste your bank's messages instead.</p>
     </div>
     <div class="phones" aria-hidden="true">
       <div class="glow"></div>
@@ -222,9 +225,25 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   <div class="stats reveal">
     <div class="stat"><b>0</b><span>accounts, servers or trackers</span></div>
     <div class="stat"><b>1</b><span>Excel file: yours, readable anywhere</span></div>
-    <div class="stat"><b>290+</b><span>automated tests on the money logic</span></div>
+    <div class="stat"><b>700+</b><span>automated tests on the money logic</span></div>
     <div class="stat"><b>2</b><span>languages, English and Arabic</span></div>
   </div>
+
+  <section id="new">
+    <div class="kicker">New in 2.0</div>
+    <h2>Ask it, scan it, say it</h2>
+    <p class="sub">Four new features, all working on the phone. Nothing goes online unless you turn it on.</p>
+    <div class="cards newin reveal">
+      <div class="card"><div class="ic" style="background: rgba(167,139,250,.15)">✨</div><h3>Buddy Assistant</h3><p>Ask about your money in your own words, in English or Egyptian Arabic.</p>
+        <ul><li>"How much on food last month?" "When did I last pay the doctor?" "And the month before?"</li><li>A small AI model on the phone reads the question; the app works out every number from your file and shows why.</li><li>Goals, savings and holdings, saved only after you confirm.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(45,212,191,.15)">🧾</div><h3>Scan receipts</h3><p>Take or pick a photo of a receipt.</p>
+        <ul><li>Reads the items, the total and the date, fully on the phone.</li><li>Arabic and English receipts, with a reader trained on Egyptian ones.</li><li>You check what it read before saving.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(236,72,153,.15)">🎙️</div><h3>Add by voice</h3><p>Hold + and say it: "200 food and 50 transport".</p>
+        <ul><li>Arabic and English numbers and dates, and your own category names.</li><li>Review what it heard, then save it all with one tap.</li><li>English is heard offline on the phone; Arabic uses Google's speech service only if you allow it.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(251,191,36,.15)">📈</div><h3>Gold &amp; dollar prices</h3><p>Off until you turn it on in Settings.</p>
+        <ul><li>Today's gold and dollar prices, once a day, to value what you hold.</li><li>Requests carry nothing about you, to a fixed list of sites.</li><li>Also how the assistant's model is downloaded (about 1.1 GB).</li></ul></div>
+    </div>
+  </section>
 
   <section id="features">
     <div class="feature reveal">
@@ -282,6 +301,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
           <li><span><b>Circle to sum.</b> Hold, then draw a loop around amounts in History, like circling something to search it. The total shows straight away.</span></li>
           <li><span><b>Sub-categories that keep up:</b> your most used come first, the rest A to Z, and a new one is one tap away.</span></li>
           <li><span><b>A change log for every amount:</b> when it was added, raised, moved or typed in Excel, as clear before-and-after cards.</span></li>
+          <li><span><b>How it was paid:</b> every month in History shows what came from income, from each wallet, and from the next salary.</span></li>
           <li><span><b>Big numbers welcome:</b> amounts into the billions, with commas as you type.</span></li>
         </ul>
       </div>
@@ -401,13 +421,11 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
     </div>
   </section>
 
-  <section id="soon">
-    <div class="kicker">Coming soon</div>
-    <h2>What's next</h2>
-    <div class="soon reveal">
-      <div class="card"><div class="ic" style="background: rgba(167,139,250,.15)">✨</div><h3>Buddy Assistant</h3><p>Ask about your money ("how much went on outings this year?"), get advice after a heavy month, and plan what to save.</p></div>
-      <div class="card"><div class="ic" style="background: rgba(45,212,191,.15)">🧾</div><h3>Receipt scanning</h3><p>Take a picture of a receipt, and the app reads the amount and the shop and suggests a category.</p></div>
-    </div>
+  <section id="get" class="reveal">
+    <div class="kicker">Get it</div>
+    <h2>Free, for Android</h2>
+    <p class="sub">Download the latest APK from GitHub and open it on your phone. It updates over an older version and keeps your file.</p>
+    <div class="cta" style="margin-top: 24px"><a class="btn main" href="https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest">Download version 2.0 ↓</a></div>
   </section>
 </main>
 

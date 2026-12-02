@@ -4,7 +4,7 @@
 
 Every expense is a cell in a normal `.xlsx` file on your phone that you can open in Excel any time. The app reads it, writes to it, and makes sense of it: where the money went, what's unusual for you, what's due next, and what's left.
 
-**[See the full page with every screen →](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/)**
+**[Download version 2.0 (APK) →](https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest)** · **[See the full page with every screen →](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/)**
 
 > The source code is private. This page shows what the app does and how it works.
 
@@ -78,13 +78,16 @@ No account, no login, no analytics, no ads; online prices and model downloads st
 
 - **Kotlin + Jetpack Compose**, Material 3 in a "Night Sky" look: four swipeable tabs, a floating bottom bar and a side menu.
 - **Apache POI** reads and writes the workbook, and known causes of "Excel says the file is damaged" are repaired on load.
-- **A pure-Kotlin core module** holds all the money logic (daily spending, wallets, carry-over, cards, gam'eya, SMS parsing, the Buddy), covered by 290+ unit tests.
+- **A pure-Kotlin core module** holds all the money logic (daily spending, wallets, carry-over, cards, gam'eya, SMS parsing, the Buddy), covered by 700+ unit tests.
 - **Two builds:** one that reads the bank SMS inbox, and one without any SMS permission (paste or share a message instead).
 
-## Coming next
+## New in 2.0
 
-- **Buddy Assistant:** ask about your money, get advice after a heavy month, and plan what to save.
-- **Receipt scanning:** take a picture, and the app reads it and suggests a category.
+- **Buddy Assistant:** ask about your money in English or Egyptian Arabic ("how much on food last month?", "and the month before?"). A small AI model on the phone reads the question; the app works out every number from your file and shows why.
+- **Scan receipts:** take or pick a photo; the items, total and date are read on the phone, Arabic and English, and you check them before saving.
+- **Add by voice:** hold + and say "200 food and 50 transport", review, save. English is heard offline; Arabic uses Google's speech service only if you allow it.
+- **Gold and dollar prices**, off until you turn them on, to value what you hold.
+- **History** shows how each month was paid: from income, each wallet and the next salary.
 
 ---
 
