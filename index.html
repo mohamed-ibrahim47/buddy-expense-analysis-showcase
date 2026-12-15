@@ -154,7 +154,7 @@ ul.ticks b { color: #fff; }
 @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
 
 .newin .card { position: relative; overflow: hidden; }
-.newin .card::after { content: "New"; position: absolute; top: 18px; right: 18px; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 99px; background: rgba(45,212,191,.15); color: var(--te); }
+.newin:not(.was) .card::after { content: "New"; position: absolute; top: 18px; right: 18px; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 99px; background: rgba(45,212,191,.15); color: var(--te); }
 .newin .card ul { margin: 10px 0 0; padding-left: 18px; color: var(--mu); font-size: 14px; display: grid; gap: 6px; }
 .dl-note { color: var(--mu); font-size: 13.5px; margin: 12px 0 0; }
 @media (max-width: 640px) { .soon { grid-template-columns: 1fr; } }
@@ -193,7 +193,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   <div class="wrap">
     <a class="logo" href="#top"><img src="images/icon.svg" alt="">Buddy Expense Analysis</a>
     <div class="links">
-      <a href="#new">New in 2.0</a>
+      <a href="#new">New in 2.1</a>
       <a href="#features">Features</a>
       <a href="#buddy">The Buddy</a>
       <a href="#screens">Screens</a>
@@ -210,7 +210,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
       <p class="lead">No account, no server, and it works offline. Every expense is a cell in a normal .xlsx file on your phone that you can open in Excel any time. The app reads it, writes to it, and makes sense of it.</p>
       <div class="cta">
         <a class="btn main" href="https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest">Download for Android ↓</a>
-        <a class="btn ghost" href="#new">What's new in 2.0 →</a>
+        <a class="btn ghost" href="#new">What's new in 2.1 →</a>
       </div>
       <p class="dl-note">A free APK from GitHub (about 55 MB), for Android 8 and newer. No bank-SMS permission: share or paste your bank's messages instead.</p>
     </div>
@@ -230,10 +230,24 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   </div>
 
   <section id="new">
-    <div class="kicker">New in 2.0</div>
-    <h2>Ask it, scan it, say it</h2>
-    <p class="sub">Four new features, all working on the phone. Nothing goes online unless you turn it on.</p>
+    <div class="kicker">New in 2.1</div>
+    <h2>Credit cards that follow the bill</h2>
+    <p class="sub">Card purchases now come off your money when the bill is due, the way your bank counts them.</p>
     <div class="cards newin reveal">
+      <div class="card"><div class="ic" style="background: rgba(236,72,153,.15)">💳</div><h3>Statement day and due day</h3><p>Set a card up the way your bank statement shows it.</p>
+        <ul><li>A purchase on or after the statement day goes on the next bill.</li><li>Statement 15 and due 5: buy on Dec 20, pay on Feb 5.</li><li>Upcoming lists every card bill, however far away.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(96,165,250,.15)">📅</div><h3>Left counts the bill, not the purchase</h3><p>Month totals still show everything you spent.</p>
+        <ul><li>Money shows what's on the card for later and which bills are due this month.</li><li>History marks card expenses and says when each one comes off.</li><li>The Assistant and Buddy agree with Left.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(167,139,250,.15)">✂️</div><h3>Pay part of a bill</h3><p>Pay any amount, and see what stays on the card.</p>
+        <ul><li>A card's details list each purchase by its category.</li><li>Deleting or editing a card expense updates the card straight away.</li></ul></div>
+      <div class="card"><div class="ic" style="background: rgba(45,212,191,.15)">🌱</div><h3>Start fresh</h3><p>When months of overspending keep Left below zero.</p>
+        <ul><li>Start counting again from this month, from the Money tab.</li><li>Undo stays there if you change your mind.</li></ul></div>
+    </div>
+
+    <div class="kicker" style="margin-top: 56px">Also new in 2.0</div>
+    <h2>Ask it, scan it, say it</h2>
+    <p class="sub">Four features, all working on the phone. Nothing goes online unless you turn it on.</p>
+    <div class="cards newin was reveal">
       <div class="card"><div class="ic" style="background: rgba(167,139,250,.15)">✨</div><h3>Buddy Assistant</h3><p>Ask about your money in your own words, in English or Egyptian Arabic.</p>
         <ul><li>"How much on food last month?" "When did I last pay the doctor?" "And the month before?"</li><li>A small AI model on the phone reads the question; the app works out every number from your file and shows why.</li><li>Goals, savings and holdings, saved only after you confirm.</li></ul></div>
       <div class="card"><div class="ic" style="background: rgba(45,212,191,.15)">🧾</div><h3>Scan receipts</h3><p>Take or pick a photo of a receipt.</p>
