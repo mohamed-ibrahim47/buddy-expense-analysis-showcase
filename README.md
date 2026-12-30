@@ -4,7 +4,7 @@
 
 Every expense is a cell in a normal `.xlsx` file on your phone that you can open in Excel any time. The app reads it, writes to it, and makes sense of it: where the money went, what's unusual for you, what's due next, and what's left.
 
-**[Download version 2.0 (APK) →](https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest)** · **[See the full page with every screen →](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/)**
+**[Download version 2.2 (APK) →](https://github.com/mohamed-ibrahim47/buddy-expense-analysis-showcase/releases/latest)** · **[See the full page with every screen →](https://mohamed-ibrahim47.github.io/buddy-expense-analysis-showcase/)**
 
 > The source code is private. This page shows what the app does and how it works.
 
@@ -80,6 +80,18 @@ No account, no login, no analytics, no ads; online prices and model downloads st
 - **Apache POI** reads and writes the workbook, and known causes of "Excel says the file is damaged" are repaired on load.
 - **A pure-Kotlin core module** holds all the money logic (daily spending, wallets, carry-over, cards, gam'eya, SMS parsing, the Buddy), covered by 700+ unit tests.
 - **Two builds:** one that reads the bank SMS inbox, and one without any SMS permission (paste or share a message instead).
+
+## New in 2.2
+
+- **Edit how an expense was paid:** cash, one of your cards, or the next salary. Moving one from a wallet to a card puts the money back in the wallet.
+- **Pick the date** when you add an expense, and change it later.
+- **Filter History** by cash, credit, wallet or next salary, each with its total for the month.
+- **Wallet history by month:** what you put in, what you spent, and where it went.
+
+## New in 2.1
+
+- **Credit cards follow the bill:** a statement day and a due day, and a purchase comes off your money when its bill is due.
+- **Start fresh** from this month when overspending keeps Left below zero.
 
 ## New in 2.0
 
